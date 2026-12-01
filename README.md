@@ -6,6 +6,13 @@ Back again for another year (even though I've not done well since 20201), the li
 
 There are a few files that help with the mechanics of the challenge itself. The value for the `session` cookie from the site is stored in the `./.session` file. The `day_prep.rb` retrieves the challenge description and builds the initial solution file using the `day_template.rb`. The input for the day's challenge is retrieved (and cached!) using code from the module defined in `input.rb`.
 
+My Personal [Leaderboard] stats:
+
+<pre>
+Day   -Part 1-   -Part 2-
+  1   16:29:18   16:31:47
+</pre>
+
 * My solutions for the original 2015 installment of the Advent of Code is in the repo: [rab/adventofcode2015](https://github.com/rab/adventofcode2015)
 * My solutions for the 2016 installment of the Advent of Code is in the repo: [rab/adventofcode2016](https://github.com/rab/adventofcode2016)
 * My solutions for the 2017 installment of the Advent of Code is in the repo: [rab/adventofcode2017](https://github.com/rab/adventofcode2017)
@@ -17,13 +24,6 @@ There are a few files that help with the mechanics of the challenge itself. The 
 * My solutions for the 2023 installment of the Advent of Code is in the repo: [rab/adventofcode2023](https://github.com/rab/adventofcode2023) (sadly, also very few)
 * oops, nothing for 2024
 * My solutions for the 2025 installment of the Advent of Code is in the repo: [rab/adventofcode2025](https://githib.com/rab/adventofcode2025) (uh oh, only 8?)
-
-My Personal [Leaderboard] stats:
-
-<pre>
-Day   -Part 1-   -Part 2-
-  1       
-</pre>
 
 Here are some of the participants using Ruby from the [Cincinnati Ruby Brigade] or who I noticed on the [Leaderboard]:
 
