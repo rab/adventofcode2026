@@ -10,6 +10,7 @@ My Personal [Leaderboard] stats:
 
 <pre>
 Day   -Part 1-   -Part 2-
+  3       >24h       >24h
   2   18:25:04       >24h
   1   16:29:18   16:31:47
 </pre>
